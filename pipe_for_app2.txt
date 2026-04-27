@@ -1,0 +1,15 @@
+Room Image
+   ↓
+Vision Model (BLIP)
+   ↓
+Room Analysis
+   ↓
+InteriorLLM (Design Reasoning)
+   ↓
+PromptCompressor (Visual Summary)
+   ↓
+PromptGenerator (Diffusion Prompt)
+   ↓
+ControlNet + Stable Diffusion
+   ↓
+Furnished Room Image (Layout Preserved)
